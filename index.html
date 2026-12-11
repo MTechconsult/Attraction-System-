@@ -269,19 +269,19 @@
       <div class="path-card" onclick="startPath('job')">
         <span class="icon">🧭</span>
         <h3>I'm Looking for Jobs</h3>
-        <p>Understand why recruiters and employers aren't naturally discovering you — and what to fix first.</p>
+        <p>Understand why recruiters and employers aren't naturally discovering you, and what to fix first.</p>
         <div class="go">Start assessment →</div>
       </div>
       <div class="path-card" onclick="startPath('client')">
         <span class="icon">🤝</span>
         <h3>I'm Looking for Clients</h3>
-        <p>For freelancers, consultants, coaches, and creators — see why ideal clients aren't finding or choosing you.</p>
+        <p>For freelancers, consultants, coaches, and creators: see why ideal clients aren't finding or choosing you.</p>
         <div class="go">Start assessment →</div>
       </div>
       <div class="path-card" onclick="startPath('business')">
         <span class="icon">🏬</span>
         <h3>I'm Looking for Customers</h3>
-        <p>For business and shop owners — understand why customers aren't naturally finding what you sell.</p>
+        <p>For business and shop owners: understand why customers aren't naturally finding what you sell.</p>
         <div class="go">Start assessment →</div>
       </div>
     </div>
@@ -297,15 +297,15 @@
     <div class="section-label">Frequently asked</div>
     <div class="faq">
       <div class="faq-item"><h4>Is this actually free?</h4><p>Yes. The full assessment and your personalized report are free. There's no obligation to buy anything afterward.</p></div>
-      <div class="faq-item"><h4>Where do the questions come from?</h4><p>Every question is drawn from a specific chapter in one of our practical guides on visibility, trust, and attraction — nothing is generic or arbitrary.</p></div>
+      <div class="faq-item"><h4>Where do the questions come from?</h4><p>Every question is drawn from a specific chapter in one of our practical guides on visibility, trust, and attraction. Nothing is generic or arbitrary.</p></div>
       <div class="faq-item"><h4>What happens to my answers?</h4><p>Your responses are used only to generate your report in this session. Nothing is shared or sold.</p></div>
-      <div class="faq-item"><h4>Will I be pressured to buy something?</h4><p>No. If your results suggest a specific guide would help with your growth areas, we'll mention it clearly at the end — as an option, not a pitch.</p></div>
+      <div class="faq-item"><h4>Will I be pressured to buy something?</h4><p>No. If your results suggest a specific guide would help with your growth areas, we'll mention it clearly at the end, as an option rather than a pitch.</p></div>
     </div>
   </div>
 
   <footer>
     <div class="wrap">
-      <p id="footer-line1">Opportunity Attraction Index™ — Powered by MTechConcept</p>
+      <p id="footer-line1">Opportunity Attraction Index™ | Powered by MTechConcept</p>
       <p id="footer-line2">Stop Chasing. Start Attracting.</p>
     </div>
   </footer>
@@ -391,7 +391,7 @@
         </svg>
         <div class="gauge-num">
           <div class="score" id="score-num">0</div>
-          <div class="level" id="score-level">—</div>
+          <div class="level" id="score-level"></div>
         </div>
       </div>
     </div>
@@ -469,7 +469,7 @@ const CONFIG = {
   BUSINESS_EBOOK_URL: "https://nestuge.com/customer-attraction"
 };
 
-// Internal lookup built from the admin config above — do not edit directly.
+// Internal lookup built from the admin config above. Do not edit directly.
 const EBOOKS = {
   job:      { title: CONFIG.JOB_EBOOK_TITLE,      url: CONFIG.JOB_EBOOK_URL },
   client:   { title: CONFIG.CLIENT_EBOOK_TITLE,   url: CONFIG.CLIENT_EBOOK_URL },
@@ -480,19 +480,19 @@ const PATH_META = {
   job: {
     label: "Job Seeker Path",
     title: "Understanding your professional visibility",
-    desc: "This assessment measures how visible, credible, and clear your professional presence is right now — the same three forces the Job Seeker guide identifies as the difference between being overlooked and being sought out.",
+    desc: "This assessment measures how visible, credible, and clear your professional presence is right now. These are the same three forces the Job Seeker guide identifies as the difference between being overlooked and being sought out.",
     ebookKey: "job"
   },
   client: {
     label: "Skilled Professional Path",
     title: "Understanding your client attraction system",
-    desc: "This assessment looks at how much trust you've built before the pitch, how clearly you're positioned, and how well your referral and follow-up systems work — the core system behind attracting the right clients.",
+    desc: "This assessment looks at how much trust you've built before the pitch, how clearly you're positioned, and how well your referral and follow-up systems work. Together, these form the core system behind attracting the right clients.",
     ebookKey: "client"
   },
   business: {
     label: "Business Owner Path",
     title: "Understanding your customer attraction system",
-    desc: "This assessment looks at how findable, trustworthy, and consistent your business feels to a new customer — the foundation behind customers finding you instead of you chasing every sale.",
+    desc: "This assessment looks at how findable, trustworthy, and consistent your business feels to a new customer. This is the foundation behind customers finding you instead of you chasing every sale.",
     ebookKey: "business"
   }
 };
@@ -519,9 +519,9 @@ const DIMENSIONS = {
 const UNIVERSAL_QUESTIONS = [
   { id:"u1", dim:"visibility", chapter:null,
     text:"When someone in your field needs what you offer, how likely are they to already know you exist?",
-    help:"Think about people outside your immediate circle — not just close contacts." },
+    help:"Think about people outside your immediate circle, not just close contacts." },
   { id:"u2", dim:"trust", chapter:null,
-    text:"How easily could a stranger find real proof of your work — reviews, results, or examples — before deciding to trust you?",
+    text:"How easily could a stranger find real proof of your work (reviews, results, or examples) before deciding to trust you?",
     help:"Consider what's visible publicly, without them having to ask you directly." },
   { id:"u3", dim:"positioning", chapter:null,
     text:"If a stranger asked what you do, how clearly could you answer in one specific sentence?",
@@ -541,7 +541,7 @@ const PATHWAY_QUESTIONS = {
   job: {
     core: [
       { id:"j3", dim:"positioning", chapter:3,
-        text:"When someone reads your professional profile, how clearly do they see the outcomes you create — not just your past job duties?",
+        text:"When someone reads your professional profile, how clearly do they see the outcomes you create, not just your past job duties?",
         help:"e.g. 'grew engagement' vs. 'managed social media accounts'." },
       { id:"j6", dim:"positioning", chapter:6,
         text:"Would a colleague describe your professional focus as a clear specialty, or as 'does a bit of everything'?",
@@ -555,7 +555,7 @@ const PATHWAY_QUESTIONS = {
     ],
     conditional: [
       { id:"j4", dim:"visibility", chapter:4,
-        text:"In the last 90 days, how often have you shared something publicly in your field — a post, comment, or article?",
+        text:"In the last 90 days, how often have you shared something publicly in your field, such as a post, comment, or article?",
         help:"" },
       { id:"j5", dim:"network", chapter:5,
         text:"How often do you reach out to people in your network with no ask attached, just to reconnect?",
@@ -568,7 +568,7 @@ const PATHWAY_QUESTIONS = {
   client: {
     core: [
       { id:"c2", dim:"trust", chapter:2,
-        text:"Where are most of your ideal clients right now — complete strangers, aware of you, or already familiar with your work?",
+        text:"Where are most of your ideal clients right now: complete strangers, aware of you, or already familiar with your work?",
         help:"Trust usually builds through these stages before someone reaches out." },
       { id:"c3", dim:"positioning", chapter:3,
         text:"How specific is your description of who you help, compared to something vague like 'I help businesses grow'?",
@@ -604,7 +604,7 @@ const PATHWAY_QUESTIONS = {
         text:"How easy would it be for a new customer to find accurate, consistent information about your business online?",
         help:"Google listing, socials, contact details, all matching." },
       { id:"b5", dim:"trust", chapter:5,
-        text:"How much visible proof — reviews, photos, clear pricing — does a new customer see before their first purchase?",
+        text:"How much visible proof (reviews, photos, clear pricing) does a new customer see before their first purchase?",
         help:"" },
       { id:"b9", dim:"readiness", chapter:9,
         text:"If demand suddenly increased, how confident are you that your response times and quality would hold up?",
@@ -645,7 +645,7 @@ const MILESTONES = [
 ];
 
 const MICROCOPY = [
-  "Great — let's keep going.",
+  "Great, let's keep going.",
   "Good. Let's understand this a little better.",
   "You're making solid progress.",
   "Just a few more questions.",
@@ -653,39 +653,39 @@ const MICROCOPY = [
 ];
 
 /* =========================================================
-   CHAPTER RECOMMENDATION COPY — plain-language, our own
+   CHAPTER RECOMMENDATION COPY: plain-language, our own
    words, referencing the real chapters from each guide
    ========================================================= */
 const CHAPTER_LIBRARY = {
   job: {
     1:{title:"The Hidden Cost of Chasing Jobs", note:"how much time and confidence constant applying is quietly costing you"},
-    2:{title:"The Visibility Shift — From Applicant to Attraction", note:"the visibility + credibility + clarity formula behind opportunities that come to you"},
+    2:{title:"The Visibility Shift: From Applicant to Attraction", note:"the visibility + credibility + clarity formula behind opportunities that come to you"},
     3:{title:"Building a Profile That Works While You Sleep", note:"rewriting your profile around outcomes instead of duties"},
-    4:{title:"Becoming Known — The Content Strategy", note:"a simple, sustainable weekly rhythm for staying visible"},
+    4:{title:"Becoming Known: The Content Strategy", note:"a simple, sustainable weekly rhythm for staying visible"},
     5:{title:"Your Network Is Your Net Worth", note:"building relationships before you need them"},
     6:{title:"Position Yourself as a Specialist", note:"narrowing your focus so you're easier to recommend"},
-    7:{title:"Proof Beats Promises — Build a Portfolio", note:"turning your past work into visible evidence"},
+    7:{title:"Proof Beats Promises: Build a Portfolio", note:"turning your past work into visible evidence"},
     8:{title:"Staying Visible Without Burning Out", note:"a pace you can actually sustain for a year, not a month"},
-    9:{title:"When Opportunities Start Coming — What Next", note:"being ready to respond well the moment interest arrives"}
+    9:{title:"When Opportunities Start Coming: What Next", note:"being ready to respond well the moment interest arrives"}
   },
   client: {
     1:{title:"The Real Cost of Chasing Clients", note:"how chasing quietly erodes your pricing power and consistency"},
-    2:{title:"The Trust Shift — From Selling to Attracting", note:"building trust in stages, before you ever pitch"},
+    2:{title:"The Trust Shift: From Selling to Attracting", note:"building trust in stages, before you ever pitch"},
     3:{title:"Niching Down So Clients Recognize Themselves in You", note:"speaking to a specific client instead of everyone"},
     4:{title:"Building an Offer People Understand in Seconds", note:"simplifying your offer into one clear sentence"},
     5:{title:"Becoming Visible in the Rooms Your Clients Are In", note:"showing up where your ideal clients already gather"},
     6:{title:"Proof, Testimonials, and the Trust Ladder", note:"collecting honest, specific proof of your results"},
-    7:{title:"Referrals — Turning Past Clients Into Your Sales Team", note:"a simple, respectful way to ask for referrals"},
+    7:{title:"Referrals: Turning Past Clients Into Your Sales Team", note:"a simple, respectful way to ask for referrals"},
     8:{title:"The Follow-Up System That Doesn't Feel Needy", note:"following up with value instead of pressure"},
     9:{title:"Handling Inbound Interest Like a Professional", note:"responding to interest quickly and confidently"}
   },
   business: {
     1:{title:"The Hidden Cost of Chasing Customers", note:"what constant discounting and pushing is really costing your margins"},
-    2:{title:"The Visibility Shift — From Advertising to Attraction", note:"building an ongoing presence instead of occasional ad bursts"},
+    2:{title:"The Visibility Shift: From Advertising to Attraction", note:"building an ongoing presence instead of occasional ad bursts"},
     3:{title:"Knowing Exactly Who Your Business Is For", note:"getting specific about your ideal customer"},
     4:{title:"Making Your Business Easy to Find", note:"a findability checklist for listings, handles, and contact info"},
     5:{title:"Building Trust Before the First Sale", note:"visible trust signals that remove hesitation"},
-    6:{title:"Word of Mouth — Your Most Powerful Sales Channel", note:"a simple system for encouraging referrals"},
+    6:{title:"Word of Mouth: Your Most Powerful Sales Channel", note:"a simple system for encouraging referrals"},
     7:{title:"Consistent Content That Brings Customers to You", note:"a healthy mix of helpful, behind-the-scenes, and proof content"},
     8:{title:"Turning First-Time Buyers Into Repeat Customers", note:"simple habits that build repeat business"},
     9:{title:"Handling Growing Demand Without Losing Trust", note:"protecting quality and trust as demand grows"}
@@ -911,7 +911,7 @@ function buildReport(){
   document.getElementById('pattern-analysis').textContent =
     `Your strongest signal is ${DIMENSIONS[topDim]}, while ${DIMENSIONS[bottomDim]} is your biggest constraint. This is a common pattern: the underlying quality is often there, but it isn't being made visible or trustworthy enough for the right people to notice it on their own. Closing this specific gap typically produces the fastest improvement in how often opportunities come to you.`;
 
-  // Recommendations — map growth dims to chapters from answered pathway questions
+  // Recommendations: map growth dims to chapters from answered pathway questions
   const chapterLib = CHAPTER_LIBRARY[state.path];
   const recsWrap = document.getElementById('recs-list');
   recsWrap.innerHTML = '';
@@ -928,7 +928,7 @@ function buildReport(){
       div.innerHTML = `
         <h4>Strengthen: ${DIMENSIONS[d]}</h4>
         <p>Based on your responses, this is one of your highest-impact opportunities right now. Chapter ${chapterNum}, "${chapterInfo.title}," covers ${chapterInfo.note}.</p>
-        <div class="chapter-tag">${EBOOKS[PATH_META[state.path].ebookKey].title} — Ch. ${chapterNum}</div>
+        <div class="chapter-tag">${EBOOKS[PATH_META[state.path].ebookKey].title} · Ch. ${chapterNum}</div>
       `;
     } else {
       div.innerHTML = `
@@ -943,7 +943,7 @@ function buildReport(){
   const actionMap = {
     visibility: {
       immediate:"Note the one or two platforms where your ideal audience already spends time.",
-      week:"Publish one honest, useful piece of content this week — no sales pitch attached.",
+      week:"Publish one honest, useful piece of content this week, with no sales pitch attached.",
       month:"Set a simple recurring reminder so visibility becomes a routine, not a one-off."
     },
     trust: {
@@ -1001,7 +1001,7 @@ function buildReport(){
     }
   });
 
-  // Ebook recommendation (single pathway-matched ebook only — never multiple)
+  // Ebook recommendation (single pathway-matched ebook only, never multiple)
   const ebookKey = PATH_META[state.path].ebookKey;
   const ebook = EBOOKS[ebookKey];
   const chapterNums = growth.map(d=>{
@@ -1015,7 +1015,7 @@ function buildReport(){
     ? `Chapters ${uniqueChapters.join(' and ')} speak directly to the areas identified in your assessment`
     : `Several chapters speak directly to the areas identified in your assessment`;
   document.getElementById('ebook-reason').textContent =
-    `${chapterText}, with practical steps, templates, and examples to help you implement what's above. It's an optional next step if you'd like a deeper walkthrough — genuinely useful whether or not you decide to get it.`;
+    `${chapterText}, with practical steps, templates, and examples to help you implement what's above. It's an optional next step if you'd like a deeper walkthrough, and it's genuinely useful whether or not you decide to get it.`;
   document.getElementById('ebook-btn').href = ebook.url;
   document.getElementById('ebook-btn').textContent = CONFIG.CONTINUE_LEARNING_BUTTON_TEXT;
 }
@@ -1026,7 +1026,7 @@ function restart(){
 }
 
 /* =========================================================
-   BRANDING INIT — populates every on-screen brand reference
+   BRANDING INIT: populates every on-screen brand reference
    from the ADMIN CONFIGURATION block above. Change CONFIG,
    not this function.
    ========================================================= */
@@ -1039,7 +1039,7 @@ function applyBranding(){
   const tagline1 = document.getElementById('brand-tagline-1');
   if(tagline1) tagline1.textContent = CONFIG.APPLICATION_TAGLINE;
   const f1 = document.getElementById('footer-line1');
-  if(f1) f1.textContent = `${CONFIG.APPLICATION_NAME} — Powered by ${CONFIG.BRAND_NAME}`;
+  if(f1) f1.textContent = `${CONFIG.APPLICATION_NAME} | Powered by ${CONFIG.BRAND_NAME}`;
   const f2 = document.getElementById('footer-line2');
   if(f2) f2.textContent = CONFIG.APPLICATION_TAGLINE;
 }
